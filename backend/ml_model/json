@@ -1,0 +1,12 @@
+[
+  {
+    "code": "def hello():\n    print('Hello')",
+    "review": "Missing docstring. Add function documentation.",
+    "language": "python"
+  },
+  {
+    "code": "function add(a,b){\n    var sum=a+b;\n    return sum;\n}",
+    "review": "Use 'const' or 'let' instead of 'var'.",
+    "language": "javascript"
+  }
+]
